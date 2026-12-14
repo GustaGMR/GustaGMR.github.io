@@ -15,11 +15,14 @@ function updateProfileInfo(profileData) {
 
     const phone = document.getElementById('profile.phone')
     phone.innerText = profileData.phone
-    phone.href = `tel:${profileData.phone}`
+    phone.href = `tel:${profileData.phone.replace(/\D/g, '')}`
 
     const email = document.getElementById('profile.email')
     email.innerText = profileData.email
     email.href = `mailto:${profileData.email}`
+
+    const summary = document.getElementById('profile.summary')
+    summary.innerText = profileData.summary
 }
 
 function updateSoftSkills(profileData) {
@@ -29,7 +32,7 @@ function updateSoftSkills(profileData) {
 
 function updateHardSkills(profileData) {
     const hardSkills = document.getElementById('profile.skills.hardSkills')
-    hardSkills.innerHTML = profileData.skills.hardSkills.map(skill => `<li><img src="${skill.logo}" alt="${skill.name}" title="${skill.name}"></li>`).join('')
+    hardSkills.innerHTML = profileData.skills.hardSkills.map(skill => `<li>${skill}</li>`).join('')
 }
 
 function updateLanguages(profileData) {
@@ -43,7 +46,7 @@ function updatePortfolio(profileData) {
         return `
             <li>
                 <h3 ${project.github ? 'class="github"' : ''}>${project.name}</h3>
-                <a href="${project.url}" target="_blank">${project.url}</a>
+                <a href="${project.url}" target="_blank" rel="noopener noreferrer">${project.url}</a>
             </li>
         `
     }).join('')
@@ -51,15 +54,33 @@ function updatePortfolio(profileData) {
 
 function updateProfessionalExperience(profileData) {
     const professionalExperience = document.getElementById('profile.professionalExperience')
-    professionalExperience.innerHTML = profileData.professionalExperience.map(experience => {
-        return `
+    professionalExperience.innerHTML = profileData.professionalExperience.map(experience => `
             <li>
                 <h3 class="title">${experience.name}</h3>
                 <p class="period">${experience.period}</p>
                 <p>${experience.description}</p>
             </li>
-        `
-    }).join('')
+        `).join('')
+}
+
+function updateEducation(profileData) {
+    const education = document.getElementById('profile.education')
+    education.innerHTML = profileData.education.map(item => `
+            <li>
+                <h3 class="title">${item.name}</h3>
+                <p class="period">${item.period}</p>
+                <p>${item.description}</p>
+            </li>
+        `).join('')
+}
+
+function updateCertifications(profileData) {
+    const certifications = document.getElementById('profile.certifications')
+    certifications.innerHTML = profileData.certifications.map(certification => `
+            <li>
+                <h3 class="title">${certification}</h3>
+            </li>
+        `).join('')
 }
 
 (async () => {
@@ -70,4 +91,6 @@ function updateProfessionalExperience(profileData) {
     updateLanguages(profileData)
     updatePortfolio(profileData)
     updateProfessionalExperience(profileData)
+    updateEducation(profileData)
+    updateCertifications(profileData)
 })()
