@@ -1,22 +1,19 @@
 {
   "name": "Gustavo Gabriel de Moraes Rosa",
   "photo": "assets/img/my-photo.png",
-  "job": "Estagiário de TI | Infraestrutura e Suporte Técnico | Em transição para Desenvolvimento de Sistemas",
+  "job": "Estagiário de TI | Desenvolvimento de Sistemas | Em transição do Direito para Tecnologia",
   "location": "Itapevi, São Paulo - SP",
   "phone": "(11) 99104-9830",
   "email": "Gustavo.grosa@gmail.com",
-  "summary": "Profissional em transição de carreira do Direito e da Administração Pública para TI, cursando Análise e Desenvolvimento de Sistemas. Atualmente atua como estagiário de infraestrutura e suporte técnico, enquanto desenvolve sua base em back-end com Python. Reúne mais de seis anos de experiência administrativa, com perfil analítico, disciplina processual e interesse em oportunidades de estágio ou nível júnior como Desenvolvedor Back-end ou Analista de Sistemas.",
+  "summary": "Bacharel em Direito em transição de carreira para TI, cursando Análise e Desenvolvimento de Sistemas. Atua como estagiário de TI na SPPREV, participando de levantamento de requisitos, testes e homologação, documentação técnica e análise de dados, após estágio em infraestrutura e suporte técnico na rede estadual de ensino. Combina base analítica e disciplina processual, construídas em mais de seis anos de experiência administrativa, com aprendizado ativo em back-end (Python e JavaScript). Busca oportunidade de estágio ou posição júnior como Desenvolvedor Back-end ou Analista de Sistemas",
   "skills": {
     "hardSkills": [
-      "Python",
-      "SQL",
-      "Diagnóstico e suporte de redes: Wi-Fi, switches e access points",
-      "Firewall Fortinet",
-      "Cabeamento estruturado e VoIP",
-      "Windows, Chrome OS e Android",
-      "Active Directory e gestão de acessos",
-      "Service Desk e boas práticas ITIL",
-      "Git, GitHub e Visual Studio Code"
+      "Linguagens: Python, JavaScript",
+      "Web & APIs: HTML5, CSS3, consumo de APIs REST (Fetch API)",
+      "Infraestrutura & Redes: diagnóstico de redes, Wi-Fi, switches, firewall Fortinet, access points, cabeamento estruturado, VoIP",
+      "Sistemas & Suporte: Windows, Chrome OS, Android, Active Directory, gestão de login institucional, Service Desk / boas práticas ITIL",
+      "Banco de Dados: SQL",
+      "Ferramentas: Git, GitHub, Visual Studio Code"
     ],
     "softSkills": [
       "Trabalho em equipe",
@@ -29,7 +26,7 @@
   },
   "languages": [
     "Português — Nativo",
-    "Inglês — Básico (leitura e escrita)"
+    "Inglês — Técnico (leitura e escrita)"
   ],
   "portfolio": [
     {
@@ -40,8 +37,13 @@
   ],
   "professionalExperience": [
     {
+      "name": "Estagiário de TI — SPPREV",
+      "period": "Set/2026 – Atual",
+      "description": "Apoia o levantamento e a documentação de requisitos junto às áreas demandantes, executa testes e homologação de funcionalidades e atualiza a documentação técnica dos sistemas, realiza análise de dados e verificação da consistência de bases, acompanha as integrações do SIGEPREV com sistemas externos, participa das atividades do Laboratório de Inovação Previdenciária, ambiente de desenvolvimento, teste e validação de soluções com metodologias ágeis, prototipação e projetos de inteligência artificial e análise de dados."
+    },    
+    {
       "name": "Estagiário de Infraestrutura e Suporte Técnico de TI — PROATI/SEDUC-SP",
-      "period": "2026 – Atual",
+      "period": "Mai/2026 - Ago/2026",
       "description": "Presta suporte técnico de Nível 1/2 em redes institucionais, incluindo switches, firewall Fortinet, Wi-Fi, access points, cabeamento estruturado e VoIP. Realiza manutenção de notebooks, desktops, tablets, Chromebooks e impressoras; atende sistemas educacionais da SEDUC e segue fluxo de diagnóstico, teste, registro e escalonamento ao NIT."
     },
     {
@@ -74,6 +76,7 @@
   ],
   "certifications": [
     "Introdução ao Git e GitHub — DIO",
-    "Fundamentos de Lógica de Programação — DIO"
+    "Fundamentos de Lógica de Programação — DIO",
+    "Trilha JavaScript Developer — DIO"
   ]
 }
