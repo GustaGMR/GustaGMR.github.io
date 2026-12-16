@@ -23,15 +23,17 @@ Veja o portfólio publicado no [GitHub Pages](https://gustagmr.github.io).
 
 Como o perfil é carregado com `fetch`, abra o projeto por meio de um servidor HTTP local, em vez de abrir o `index.html` diretamente.
 
-### Com Python
+### No Windows, com Python
 
 Na pasta do projeto, execute:
 
 ```bash
-python -m http.server 8000
+py -m http.server 8000
 ```
 
 Depois, acesse [http://localhost:8000](http://localhost:8000) no navegador.
+
+Se o comando `py` não estiver disponível, tente `python -m http.server 8000`.
 
 Também é possível usar a extensão **Live Server** do Visual Studio Code e abrir o `index.html` com ela.
 
